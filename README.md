@@ -241,19 +241,17 @@ fairly-made-databird/
 │   │    # (accord de confidentialité avec Fairly Made)
 │   │
 │   └── sample_clean_data/
-│         ├── impacts_compositions_sample.csv         # Échantillon de la table combinée impacts_composition (5 lignes)
+│         ├── impacts_compositions_sample.csv         # Échantillon de la table combinée impacts_compositions (5 lignes)
 │         ├── products_clean_sample.csv        # Échantillon des produits nettoyés (5 lignes)
 │         └── traceability_clean_sample.csv    # Traçabilité néttoyée (5 lignes)
 │
-├── dashboard/
-│   ├── screenshots/
-│   │   ├── 01_analysis_tab.png
-│   │   ├── 02_trend_curves_tab.png
-│   │   └── 03_client_view_tab.png
-│   └── demo_video.mp4                 # Vidéo de démonstration du dashboard
-│
-└── docs/
-    └── data_dictionary.md             # Description détaillée des variables
+└── dashboard/
+    ├── screenshots/
+    │   ├── 01_analysis_tab.png
+    │   ├── 02_trend_curves_tab.png
+    │   └── 03_client_view_tab.png
+    └── demo_video.mp4                 # Vidéo de démonstration du dashboard
+
 ```
 
 ---
