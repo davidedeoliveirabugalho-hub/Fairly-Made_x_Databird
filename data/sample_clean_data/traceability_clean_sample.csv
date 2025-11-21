@@ -1,0 +1,6 @@
+product_id,process_order,step_name,step_scope,step_desc_en,country
+96a38-b304,5,PREPARATION,RAW MATERIAL,Fiber Preparation,
+21a1b-0019,5,WEAVING,COMPONENT,Weaving,IT
+34191-90e3,3,DYEING,COMPONENT,Dyeing,CN
+4ccb6-b66e,4,DYEING,COMPONENT,Dyeing,
+42e44-453b,1,WAREHOUSE,PRODUCT,Warehouse,FR

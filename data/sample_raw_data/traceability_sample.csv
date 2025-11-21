@@ -1,0 +1,6 @@
+product_id,process_order,step_name,step_scope,step_desc_en,step_desc_fr,country
+a3d48-fcd0,6,PREPARATION,RAW MATERIAL,Fiber Preparation,Préparation des fibres,
+8aff4-0921,5,PREPARATION,RAW MATERIAL,Fiber Preparation,Préparation des fibres,
+6f0f1-acf1,3,QUALITY_CHECK,COMPONENT,Quality check,Contrôle qualité,
+147f2-8d9d,4,DYEING,COMPONENT,Dyeing,Teinture,IT
+04d73-8dae,3,DYEING,COMPONENT,Dyeing,Teinture,IT
